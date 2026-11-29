@@ -1,5 +1,7 @@
+import { DetectionsPage } from '@/detections/ui/detections-page.tsx'
+
 const App = () => {
-  return <main>Vision events</main>
+  return <DetectionsPage />
 }
 
 export default App
