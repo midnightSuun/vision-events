@@ -15,7 +15,7 @@ export default defineConfig({
   },
   server: {
     proxy: {
-      '/detections': 'http://localhost:8001',
+      '/detections': 'http://localhost:8000',
     },
   },
 })

@@ -1,7 +1,13 @@
 from datetime import datetime
-from typing import Any
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
+
+
+class DetectionsPayloadDto(BaseModel):
+    model_config = ConfigDict(extra="allow")
+
+    label: str
+    confidence: float
 
 
 class DetectionResponseDto(BaseModel):
@@ -9,5 +15,5 @@ class DetectionResponseDto(BaseModel):
     frame_id: str
     camera_id: str
     object_key: str
-    detections: dict[str, Any]
+    detections: DetectionsPayloadDto
     created_at: datetime

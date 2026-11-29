@@ -20,7 +20,8 @@ export const DetectionsPage = () => {
         {detections.map((detection) => (
           <li key={detection.id}>
             <div>{detection.camera_id}</div>
-            <div>{detection.object_key}</div>
+            <div>{detection.detections?.label}</div>
+            <div>{detection.detections?.confidence}</div>
             <div>{new Date(detection.created_at).toLocaleString()}</div>
           </li>
         ))}
